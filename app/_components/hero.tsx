@@ -7,7 +7,7 @@ import catImage from '../../public/cat-hero.png'
 
 export function Hero(){
     return(
-        <section className="bg-[#e84c3d] text-white relative overflow-hidden">
+        <section className="bg-[#3da4e8] text-white relative overflow-hidden">
             <div>
                 <Image src={heroDogImage} alt="Foto do cachorro" fill sizes='100vw' priority className='object-cover opacity-60 lg:hidden'/>
                 <div className='absolute inset-0 bg-black/40 lg:hidden'/>
@@ -19,13 +19,11 @@ export function Hero(){
                         <p className="lg:text-lg">Oferecemos os melhores serviços para garantir o bem-estar e a felicidade do seu amigo de quatro patas.</p>
                         <div className="flex">
                             
-                            <a className="bg-green-500 px-5 py-2 rounded-md font-semibold flex items-center justify-center gap-2" href="#"><WhatsappLogoIcon className="h-5 w-5"/>Contato via Whatsapp</a>
+                            <a className="bg-zinc-800 px-5 py-2 rounded-md font-semibold flex items-center justify-center gap-2 hover:bg-zinc-700 transition-colors" href="#"><WhatsappLogoIcon className="h-5 w-5"/>Contato via Whatsapp</a>
                         </div>
-                        <div className="mt-8">
+                        <div className="mt-8 mb-8">
                             <p className="text-sm mb-4"><b className="bg-black text-white px-2 py-1 rounded-md">5%</b> de desconto na primeira compra.</p>
                         </div>
-                        <Image src={catImage} alt="Foto do gato" quality={100} className='w-32  mt-4 hidden lg:block'/>
-
                     </div> 
 
                     <div className='hidden md:block h-full w-full relative'>
