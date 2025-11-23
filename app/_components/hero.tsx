@@ -6,7 +6,7 @@ import Image from 'next/image'
 
 export function Hero(){
     return(
-        <section className="bg-[#3da4e8] text-white relative overflow-hidden">
+        <section className="bg-red-400 text-white relative overflow-hidden">
             <div>
                 <Image src={heroDogImage} alt="Foto do cachorro" fill sizes='100vw' priority className='object-cover opacity-60 lg:hidden'/>
                 <div className='absolute inset-0 bg-black/40 lg:hidden'/>

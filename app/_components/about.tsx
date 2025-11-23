@@ -37,20 +37,20 @@ export function About(){
                         <p className="text-zinc-500">Na PetJoy, acreditamos que cada pet merece uma experiência única, cheia de conforto, cuidado e bem-estar. Por isso, criamos um espaço acolhedor, pensado para oferecer serviços de qualidade, produtos selecionados e uma equipe apaixonada por animais. Nosso compromisso é garantir que seu melhor amigo receba toda a atenção, carinho e segurança que ele merece — porque para nós, cuidar do seu pet é mais do que um serviço: é um gesto de amor.</p>
                         <ul className="space-y-4">
                             <li className="flex items-center gap-2">
-                                <Check className="text-[#3da4e8]"/>
+                                <Check className="text-red-500"/>
                                 Aberto desde 2006
                             </li>
                             <li className="flex items-center gap-2">
-                                <Check className="text-[#3da4e8]"/>
+                                <Check className="text-red-500"/>
                                 Equipe com mais de 10 veterinários.
                             </li>
                             <li className="flex items-center gap-2">
-                                <Check className="text-[#3da4e8]"/>
+                                <Check className="text-red-500"/>
                                 Qualidade é nossa prioridade.   
                             </li>
                         </ul>
                         <div className="flex gap-2">
-                            <a className="bg-[#3da4e8] text-white px-4 py-2 rounded-md font-semibold flex w-fit items-center justify-center gap-2 hover:bg-[#2a7bb8] duration-300 transition-colors" href="#"><WhatsappLogoIcon className="h-5 w-5"/>Contato via Whatsapp</a>
+                            <a className="bg-red-400 text-white px-4 py-2 rounded-md font-semibold flex w-fit items-center justify-center gap-2 hover:bg-[#dc5151] duration-300 transition-colors" href="#"><WhatsappLogoIcon className="h-5 w-5"/>Contato via Whatsapp</a>
                             <a className= "font-semibold flex w-fit items-center justify-center gap-2" href="#"><MapPin className="h-5 w-5"/>Endereço da loja</a>
                         </div>
                     </div>
