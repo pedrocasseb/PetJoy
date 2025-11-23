@@ -3,7 +3,6 @@
 import { WhatsappLogoIcon } from '@phosphor-icons/react' 
 import heroDogImage from '../../public/bg-hero.png'
 import Image from 'next/image'
-import catImage from '../../public/cat-hero.png'
 
 export function Hero(){
     return(

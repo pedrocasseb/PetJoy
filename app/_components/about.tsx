@@ -18,7 +18,7 @@ export function About(){
                                 alt="foto do cachorro"
                                 fill
                                 quality={100}
-                                className="object-cover hover:scale-110 duration-300    "
+                                className="object-cover"
                                 priority
                             />
                         </div>
