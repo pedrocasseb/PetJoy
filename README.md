@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PetJoy
 
-## Getting Started
+Site institucional de um petshop criado com Next.js + React + TailwindCSS.
 
-First, run the development server:
+![Minha Imagem](public/screenshot.jpeg)
 
-```bash
+
+## Visão geral
+Projeto frontend com rotas App Router (Next 13+), componentes React funcionais e uso de bibliotecas como `embla-carousel`, `lucide-react` e `@phosphor-icons/react`.
+
+## Tecnologias
+- Next.js 16 ([next.config.ts](next.config.ts))
+- React 19
+- TypeScript ([tsconfig.json](tsconfig.json))
+- Tailwind CSS ([postcss.config.mjs](postcss.config.mjs), [app/globals.css](app/globals.css))
+- Embla Carousel ([app/_components/testimonials.tsx](app/_components/testimonials.tsx), [app/_components/services.tsx](app/_components/services.tsx))
+
+## Estrutura principal
+- Páginas / layout:
+  - [app/layout.tsx](app/layout.tsx)
+  - [app/page.tsx](app/page.tsx)
+- Componentes principais:
+  - [`Hero`](app/_components/hero.tsx) — [app/_components/hero.tsx](app/_components/hero.tsx)
+  - [`About`](app/_components/about.tsx) — [app/_components/about.tsx](app/_components/about.tsx)
+  - [`Services`](app/_components/services.tsx) — [app/_components/services.tsx](app/_components/services.tsx)
+  - [`Testimonials`](app/_components/testimonials.tsx) — [app/_components/testimonials.tsx](app/_components/testimonials.tsx)
+  - [`Footer`](app/_components/footer.tsx) — [app/_components/footer.tsx](app/_components/footer.tsx)
+- UI / utilitários:
+  - [`Button`](components/ui/button.tsx) — [components/ui/button.tsx](components/ui/button.tsx)
+  - [`cn`](lib/utils.ts) — [lib/utils.ts](lib/utils.ts)
+- Configurações:
+  - [package.json](package.json)
+  - [components.json](components.json)
+  - [postcss.config.mjs](postcss.config.mjs)
+
+## Scripts úteis
+Veja todos os scripts em [package.json](package.json).
+
+Para rodar localmente:
+// (run in project root)
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Para build e start:
+npm run build
+npm run start
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Obs: o projeto usa Next App Router; as páginas e componentes estão dentro de [app/](app).
 
-## Learn More
+## Como contribuir
+1. Faça fork / branch com nome descritivo.
+2. Atualize componentes em [app/_components/](app/_components/).
+3. Rode testes manuais com `npm run dev` e verifique estilos em [app/globals.css](app/globals.css).
+4. Abra PR com descrição das mudanças.
 
-To learn more about Next.js, take a look at the following resources:
+## Notas adicionais
+- Imagens estão em `public/` (referenciadas por componentes em [app/_components/](app/_components/)).
+- Variáveis de tipagem e builds de desenvolvimento ficam em `.next/` (gerado pelo Next).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
+Projeto pronto para desenvolvimento e customização. Abra os arquivos referenciados acima para editar componentes ou estilos.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Projeto criado por Sujeito Programador e com algumas modificações minhas.
